@@ -25,13 +25,6 @@
     "contactEmail": "Alon@eshkol.co.il"
   },
   {
-    "title": "מהנדס/ת ביצוע",
-    "slug": "site-engineer",
-    "location": "אתרי החברה",
-    "employmentType": "student",
-    "contactEmail": "Alon@eshkol.co.il"
-  },
-  {
     "title": "מנהל/ת פרויקט",
     "slug": "project-manager",
     "location": "תל אביב",
@@ -51,6 +44,13 @@
     ],
     "hours": "ימים א'–ה' בין 07:00 ל-19:00, ויום ו' בין 07:00 ל-13:00 פעם בשלושה שבועות",
     "datePosted": "2026-11-22",
+    "contactEmail": "Alon@eshkol.co.il"
+  },
+  {
+    "title": "מהנדס/ת ביצוע",
+    "slug": "site-engineer",
+    "location": "אתרי החברה",
+    "employmentType": "student",
     "contactEmail": "Alon@eshkol.co.il"
   }
 ]
