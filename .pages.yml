@@ -1,0 +1,86 @@
+# משרות באתר אשכול — ממשק הניהול של המשרות בלבד.
+# כל שמירה מגיעה לאתר eshkol.co.il לבד, תוך כרבע שעה עד חצי שעה (סנכרון אוטומטי).
+content:
+  - name: guide
+    label: "מדריך: איך מעלים משרה"
+    type: file
+    path: content/guide.json
+    format: json
+    operations:
+      delete: false
+    fields:
+      - name: add
+        label: "איך מוסיפים משרה?"
+        type: text
+        readonly: true
+      - name: edit
+        label: "איך משנים או מורידים משרה?"
+        type: text
+        readonly: true
+      - name: when
+        label: "מתי זה מופיע באתר?"
+        type: text
+        readonly: true
+      - name: oops
+        label: "טעיתי. מה עושים?"
+        type: text
+        readonly: true
+
+  - name: jobs
+    label: "משרות"
+    type: file
+    path: content/jobs.json
+    format: json
+    list: true
+    operations:
+      delete: false
+    fields:
+      - name: title
+        label: "שם התפקיד"
+        type: string
+        description: "לדוגמה: מנהל/ת עבודה."
+        required: true
+      - name: location
+        label: "מיקום"
+        type: string
+        description: "לדוגמה: תל אביב."
+      - name: employmentType
+        label: "היקף משרה"
+        type: select
+        options:
+          values:
+            - { value: full-time, label: "משרה מלאה" }
+            - { value: part-time, label: "משרה חלקית" }
+            - { value: student, label: "משרת סטודנט/ית" }
+            - { value: temp, label: "זמני" }
+      - name: about
+        label: "על התפקיד"
+        type: text
+        description: "פסקה קצרה על החברה ועל התפקיד."
+      - name: responsibilities
+        label: "תחומי אחריות"
+        type: string
+        list: true
+        description: "שורה לכל תחום. מוסיפים שורה בכפתור + ."
+      - name: requirements
+        label: "דרישות"
+        type: string
+        list: true
+        description: "שורה לכל דרישה. אפשר לציין (חובה) או (יתרון)."
+      - name: hours
+        label: "ימי ושעות עבודה"
+        type: string
+        description: "לדוגמה: ימים א'–ה' בין 08:00 ל-17:00."
+      - name: datePosted
+        label: "תאריך פרסום"
+        type: date
+        description: "היום שבו המשרה עלתה. גוגל משתמש בו כדי להציג את המשרה בחיפוש משרות."
+      - name: contactEmail
+        label: "מייל של מנהל המשרה"
+        type: string
+        description: "מקבל עותק של קורות החיים למשרה הזו. לא חובה."
+      - name: slug
+        label: "כתובת העמוד באנגלית (לא חובה)"
+        type: string
+        description: "אותיות קטנות באנגלית ומקפים, לדוגמה: project-manager. אם ריק — נוצרת כתובת אוטומטית. במשרה קיימת לא משנים."
+        pattern: "^[a-z0-9-]*$"
